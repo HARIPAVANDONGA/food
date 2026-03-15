@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    @import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Smooch+Sans:wght@100..900&display=swap');
+
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+
+    }
+
+    .banner {
+        background: linear-gradient(360deg, #11111172), url("https://images.pexels.com/photos/2271106/pexels-photo-2271106.jpeg");
+        height: 100vh;
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-attachment: fixed;
+    }
+
+    .banner h1 {
+        color: #fff;
+        font-size: 3rem;
+        text-transform: uppercase;
+        text-align: center;
+        text-shadow: 2px 10px 15px rgba(255, 0, 0, 0.707);
+        font-family: "Smooch Sans", sans-serif;
+        padding: 50px 0px 0px;
+    }
+
+    .searchbar input {
+        width: 300px;
+        height: 30px;
+        border-top-left-radius: 20px;
+        border-bottom-left-radius: 20px;
+        background-color: #f5f2f2e4;
+        border: 2px solid #111;
+        box-shadow: 2px 2px 4px #945a5abc;
+        padding: 10px 0 0 0px;
+    }
+
+    .searchbar button {
+        width: 50px;
+        height: 30px;
+        border-top-right-radius: 20px;
+        border-bottom-right-radius: 20px;
+        padding: 10px 0 0px 0;
+
+
+    }
+
+    .searchbar {
+        align-items: center;
+        justify-content: center;
+        display: flex;
+    }
+
+    .banner .searchbar input::placeholder {
+        color: blue;
+        font-size: 20px;
+    }
+
+    .slider {
+        margin: 10% 10%;
+        display: flex;
+        text-align: center;
+        overflow-x: scroll;
+    }
+
+    .slider::-webkit-scrollbar {
+        display: none;
+    }
+
+    .slider .slide-item img {
+        height: 150px;
+        width: 150px;
+        border-radius: 50%;
+        transform: 420ms;
+    }
+.slider .slide-item img:hover{
+    transform: scale(0.5);
+}
+    .slider .slide-item {
+        margin: 0 40px;
+    }
+
+    .slider .slide-item h1 {
+        font-size: 0.8rem;
+        font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    }
+</style>
+
+<body>
+    <!-- navbar -->
+    <!-- banner -->
+    <div class="banner">
+        <h1>TASTY JUNK FOOD</h1>
+        <div class="searchbar">
+            <input type="search" placeholder="search here">
+            <button>search</button>
+        </div>
+    </div>
+</body>
+<!--slidebar-->
+<div class="slider">
+    <div class="slide-item">
+        <img src="https://images.pexels.com/photos/4439740/pexels-photo-4439740.jpeg" alt="">
+        <h1>CHICK1</h1>
+    </div>
+    <div class="slide-item">
+        <img src="https://images.pexels.com/photos/16107645/pexels-photo-16107645.jpeg" alt="">
+        <h1>CHICK2</h1>
+    </div>
+    <div class="slide-item">
+        <img src="https://images.pexels.com/photos/18601877/pexels-photo-18601877.jpeg" alt="">
+        <h1>CHICK3</h1>
+    </div>
+    <div class="slide-item">
+        <img src="https://images.pexels.com/photos/6260921/pexels-photo-6260921.jpeg" alt="">
+        <h1>CHICK4</h1>
+    </div>
+    <div class="slide-item">
+        <img src="https://images.pexels.com/photos/106343/pexels-photo-106343.jpeg" alt="">
+        <h1>CHICK5</h1>
+    </div>
+    <div class="slide-item">
+        <img src="https://images.pexels.com/photos/6210947/pexels-photo-6210947.jpeg" alt="">
+        <h1>CHICK6</h1>
+    </div>
+    <div class="slide-item">
+        <img src="https://images.pexels.com/photos/4439740/pexels-photo-4439740.jpeg" alt="">
+        <h1>CHICK1</h1>
+    </div>
+    <div class="slide-item">
+        <img src="https://images.pexels.com/photos/16107645/pexels-photo-16107645.jpeg" alt="">
+        <h1>CHICK2</h1>
+    </div>
+    <div class="slide-item">
+        <img src="https://images.pexels.com/photos/18601877/pexels-photo-18601877.jpeg" alt="">
+        <h1>CHICK3</h1>
+    </div>
+    <div class="slide-item">
+        <img src="https://images.pexels.com/photos/6260921/pexels-photo-6260921.jpeg" alt="">
+        <h1>CHICK4</h1>
+    </div>
+    <div class="slide-item">
+        <img src="https://images.pexels.com/photos/106343/pexels-photo-106343.jpeg" alt="">
+        <h1>CHICK5</h1>
+    </div>
+    <div class="slide-item">
+        <img src="https://images.pexels.com/photos/6210947/pexels-photo-6210947.jpeg" alt="">
+        <h1>CHICK6</h1>
+    </div>
+</div>
+<!-- cards -->
+<!-- sidebar -->
+<!-- feq -->
+<!-- footer -->
+
+</body>
+
+</html>
